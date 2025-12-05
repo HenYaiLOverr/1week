@@ -1,0 +1,191 @@
+<html>
+    <head>
+        <title>ЭлектроМания - Магазин электроники</title>
+        <style>
+            header {
+                background: darkslategray;
+                display: flex;
+                align-items: center;
+                padding: 10px 20px;
+                height: 80px;
+                color: white;
+            }
+            header img {
+                height: 60px;
+                margin-right: 15px;
+            }
+            header p {
+                font-family: Arial;
+                font-size: 22px;
+                margin: 0;
+            }
+            
+            nav {
+                background: #f8f8f8;
+                padding: 10px 20px;
+                display: flex;
+                justify-content: space-around;
+                border-bottom: 1px solid #ddd;
+            }
+            nav a {
+                font-family: Arial;
+                font-size: 18px;
+                color: darkslategray;
+                text-decoration: none;
+                padding: 5px 10px;
+            }
+            nav a:hover {
+                color: #007acc;
+            }
+            
+            main {
+                padding: 20px;
+                font-family: Arial;
+            }
+            main h1 {
+                font-size: 40px;
+                font-weight: bold;
+                color: #003366;
+                text-align: center;
+            }
+            form {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin: 20px 0;
+            }
+            form label {
+                font-size: 18px;
+                margin-right: 10px;
+            }
+            form select {
+                padding: 5px;
+                font-size: 16px;
+            }
+            
+            .rounded-box {
+                background-color: #0055aa;
+                border-radius: 10px;
+                padding: 15px;
+                margin: 20px auto;
+                width: calc(100% - 40px);
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                color: white;
+                box-sizing: border-box;
+            }
+            .rounded-box img {
+                border-radius: 5px;
+                margin-bottom: 10px;
+            }
+            
+            .section {
+                margin: 40px 0;
+            }
+            .section h2 {
+                font-family: Arial;
+                color: #007acc;
+            }
+            .section p {
+                font-family: Arial;
+                font-size: 18px;
+            }
+            button {
+                font-family: Arial;
+                border: 2px solid #007acc;
+                font-size: 15px;
+                color: #007acc;
+                background: none;
+                padding: 5px 10px;
+                cursor: pointer;
+            }
+            button:hover {
+                background-color: #007acc;
+                color: white;
+            }
+            
+            footer {
+                background-color: #f0f0f0;
+                padding: 20px;
+                text-align: center;
+                font-family: Arial;
+                font-size: 16px;
+                border-top: 1px solid #ddd;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <img src="https://avatars.mds.yandex.net/i?id=aa38d8b0e64d4342e9148a09bda97ca758810ad3-10640163-images-thumbs&n=13">
+            <p>
+                <strong>ЭлектроМания - Скидки до 40%!</strong>
+                <a href="#promo" style="color: #ffdd57; text-decoration: none;">Узнать больше</a>
+            </p>
+        </header>
+        <nav>
+            <a href="#products">Продукция</a>
+            <a href="#promo">Акции</a>
+            <a href="#delivery">Доставка</a>
+            <a href="#about">О магазине</a>
+        </nav>
+        <main>
+            <h1>TechZone</h1>
+            
+            <form>
+                <label for="city">Выберите город доставки: </label>
+                <select id="city" name="city">
+                    <option value="Москва">Москва</option>
+                    <option value="Санкт-Петербург">Санкт-Петербург</option>
+                    <option value="Казань">Казань</option>
+                    <option value="Новосибирск">Новосибирск</option>
+                </select>
+            </form>
+            
+            <section id="products">
+                <div class="rounded-box">
+                    <img src="https://avatars.mds.yandex.net/i?id=96bb263a3f82f1f30a709f511f2f6e7064fd19b7-4267124-images-thumbs&n=13">
+                    <p>Смартфоны</p>
+                </div>
+                <div class="rounded-box">
+                    <img src="https://avatars.mds.yandex.net/i?id=34121c4d33e917b20f1d7bf56c8f02f4dd61a68d-5235306-images-thumbs&n=13">
+                    <p>Ноутбуки</p>
+                </div>
+                <div class="rounded-box">
+                    <img src="https://avatars.mds.yandex.net/i?id=b7d81d01860662bb03c6d7e369a60eea09b515ae-11374185-images-thumbs&n=13">
+                    <p>Телевизоры</p>
+                </div>
+                <div class="rounded-box">
+                    <img src="https://avatars.mds.yandex.net/i?id=0c5382546b3cb62050d8aa7d68da63b25cfbdf89-10498726-images-thumbs&n=13">
+                    <p>Аксессуары</p>
+                </div>
+            </section>
+            
+            <section id="promo" class="section">
+                <h2>Сезонное предложение</h2>
+                <p>Скидка до 40% на избранные товары! Проверьте раздел "Акции", чтобы не пропустить лучшие предложения.</p>
+                <img src="https://avatars.mds.yandex.net/i?id=981cd6c0d737cabbbeff7164e56ed978ecc44ecc-12583108-images-thumbs&n=13" style="display:block; margin: 0 auto; border-radius: 10px;">
+            </section>
+            
+            <section id="delivery" class="section">
+                <h2>Доставка и гарантия</h2>
+                <button onclick="document.querySelector('footer').scrollIntoView({behavior: 'smooth'})">Контакты</button>
+                <p>Быстрая и удобная доставка по всей России. Мы заботимся о качестве сервиса и предоставляем гарантии на все товары.</p>
+                <p>За дополнительной информацией обращайтесь в наш магазин или по телефону.</p>
+            </section>
+            
+            <section id="about" class="section">
+                <h2>О магазине</h2>
+                <p>Мы предлагаем новейшие модели электроники с гарантией качества и обслуживания. Магазин "ЭлектроМания" начал свою работу в 2010 году и постоянно расширяет ассортимент.</p>
+                <img src="https://avatars.mds.yandex.net/i?id=764d2a7a3645b208876d671b3a339678a7ba0520-5219934-images-thumbs&n=13" style="display: block; margin: 10px auto; border-radius: 10px;">
+                <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})">Наверх</button>
+            </section>
+        </main>
+        <footer>
+            <p><strong>Контакты</strong></p>
+            <p>Email: gmaiL123@gmod.com</p>
+            <p>Тел.: +1 (111) 111-11-11</p>
+            <p>Адрес: какой-нибудь адрес </p>
+        </footer>
+    </body>
+</html>
